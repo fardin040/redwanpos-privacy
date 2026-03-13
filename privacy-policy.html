@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy – RedwanPOS</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; color: #1e293b; line-height: 1.7; }
+        h1 { color: #6366f1; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+        h2 { color: #334155; margin-top: 2rem; }
+        .updated { color: #64748b; font-size: 0.9rem; }
+        a { color: #6366f1; }
+        .highlight { background: #f1f5f9; border-left: 4px solid #6366f1; padding: 0.75rem 1rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: March 13, 2026</p>
+
+<p>This Privacy Policy describes how <strong>RedwanPOS</strong> ("we", "our", or "the application") handles information when you use our Point of Sale software and its Google Drive backup integration.</p>
+
+<div class="highlight">
+    <strong>Summary:</strong> RedwanPOS only accesses your Google Drive to store and retrieve your own backup files. We never read, modify, or share any other files in your Google Drive.
+</div>
+
+<h2>1. Information We Access</h2>
+<p>When you connect Google Drive to RedwanPOS, our application requests access to:</p>
+<ul>
+    <li><strong>Google Drive files (limited scope)</strong> — specifically the <code>drive.file</code> scope, which only allows the app to create, read, update, and delete files that the app itself has created.</li>
+</ul>
+<p>We do <strong>not</strong> access:</p>
+<ul>
+    <li>Your personal Google account information</li>
+    <li>Files in your Drive created by other applications</li>
+    <li>Your Gmail, Calendar, Contacts, or any other Google service</li>
+</ul>
+
+<h2>2. How We Use Google Drive</h2>
+<p>RedwanPOS uses the Google Drive API exclusively to:</p>
+<ul>
+    <li>Upload encrypted database backup files to a folder named <code>RedwanPOS_Backups</code> in your Google Drive</li>
+    <li>List previously uploaded backup files for restore purposes</li>
+    <li>Download backup files when you request a restore</li>
+</ul>
+
+<h2>3. Data Encryption</h2>
+<p>All backup files are <strong>AES-256 encrypted</strong> before being uploaded to Google Drive. The encryption key is stored locally on your device and is never transmitted to us or to Google.</p>
+
+<h2>4. Data Storage</h2>
+<ul>
+    <li>Backup files are stored in <strong>your own Google Drive account</strong> — not on our servers.</li>
+    <li>We do not operate any servers that receive, process, or store your business data.</li>
+    <li>RedwanPOS is a <strong>self-hosted software</strong> that runs entirely on your local machine.</li>
+</ul>
+
+<h2>5. Data Sharing</h2>
+<p>We do not share, sell, rent, or otherwise disclose your data or Google account access to any third parties. Your backup data remains private in your own Google Drive account.</p>
+
+<h2>6. OAuth Token Storage</h2>
+<p>When you authorize Google Drive access, an OAuth token is stored locally on your computer (in the application's <code>backups/</code> folder). This token allows the application to upload backups without requiring you to log in repeatedly. You can revoke this access at any time from your <a href="https://myaccount.google.com/permissions" target="_blank">Google Account permissions page</a>.</p>
+
+<h2>7. Children's Privacy</h2>
+<p>RedwanPOS is a business management tool not directed at children under the age of 13. We do not knowingly collect any personal information from children.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date.</p>
+
+<h2>9. Contact Us</h2>
+<p>If you have any questions about this Privacy Policy, please contact us at:</p>
+<p>
+    <strong>RedwanPOS</strong><br>
+    Email: <a href="mailto:redwan@example.com">redwan@example.com</a>
+</p>
+
+<hr style="margin: 2rem 0; border: none; border-top: 1px solid #e2e8f0;">
+<p style="color:#94a3b8; font-size:0.85rem;">This privacy policy applies to the RedwanPOS application and its Google Workspace API usage. RedwanPOS is not affiliated with or endorsed by Google LLC.</p>
+
+</body>
+</html>
